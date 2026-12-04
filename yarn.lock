@@ -2727,9 +2727,9 @@ std-env@^4.3.0:
   integrity sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==
 
 storybook@^10.6.2:
-  version "10.6.8"
-  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.8.tgz#75c0de01b1a8c11037038e6bcd155b8268818290"
-  integrity sha512-evtpCo87LwamL5oMQJmtD0kaQNOBePOAbhW9WlM2zW5nItbtDHeXVBLJR4d3Wld9++XhPntaGJKE3RUw6c0VVg==
+  version "10.6.9"
+  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.9.tgz#cf6f895e75a90cfffc22abb7d52911528bd851f4"
+  integrity sha512-oHrKKrDqpvIgwo8631SlHR/20pSOKStm5PQ+SxXXjSanE+xnQwu0az+n7GaBCpNKOOzrgfiA+ML+o2TcwLAQ9g==
   dependencies:
     "@storybook/global" "^5.0.0"
     "@storybook/icons" "^2.0.2"
