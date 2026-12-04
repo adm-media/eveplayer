@@ -31,6 +31,13 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    env:
+      # setup-node writes `_authToken=${NODE_AUTH_TOKEN}` into .npmrc when
+      # registry-url is set, and since v7 it no longer exports a dummy value
+      # for it. Yarn 1 refuses to start when that variable is undefined
+      # ("Failed to replace env in config"), so define it empty. npm publish
+      # is unaffected: trusted publishing authenticates through OIDC.
+      NODE_AUTH_TOKEN: ""
     steps:
       # Releasing from a feature branch would publish work that is not on the
       # default branch, under a tag nobody can find.
