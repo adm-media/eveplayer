@@ -4,6 +4,19 @@ Every notable change to `@admmedia/eveplayer`, newest first. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-04
+
+### Changed
+
+- The bundled Video.js moves from 8.24.0 to 8.24.2, and
+  `@videojs/http-streaming` (VHS) from 3.17.5 to 3.17.6 together with the
+  parsers it ships (m3u8-parser 7.2.1, mpd-parser 1.4.1, mux.js 7.1.1,
+  aes-decrypter 4.0.3, @videojs/vhs-utils 4.1.3). Upstream these are
+  maintenance releases (dependency and security audit fixes); the player's
+  behaviour and public API do not change.
+- The type declarations list the type-only exports on their own
+  `export type { … }` line. The exported names are the same.
+
 ## [1.2.0] - 2026-10-20
 
 ### Added
@@ -69,6 +82,7 @@ Every notable change to `@admmedia/eveplayer`, newest first. The format follows
 
 First public release.
 
+[1.2.1]: https://github.com/adm-media/eveplayer/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/adm-media/eveplayer/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/adm-media/eveplayer/compare/v1.0.2...v1.1.0
 [1.0.2]: https://github.com/adm-media/eveplayer/compare/v1.0.1...v1.0.2
