@@ -30,6 +30,14 @@ updates:
       # Matches the Node version used in CI (22).
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # Video.js 10 is a rewrite with a different architecture and plugin
+      # model, not an upgrade path for the 8.x engine bundled here. Moving to
+      # it (or to another engine) is a deliberate migration, not a bump.
+      # Patch and minor updates (security fixes included) still come through.
+      - dependency-name: "video.js"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@videojs/http-streaming"
+        update-types: ["version-update:semver-major"]
     groups:
       # Packages that must move together, at any update type.
       eslint:
